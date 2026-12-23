@@ -1,0 +1,52 @@
+{
+  "tool": "DynaMine via b2bTools 3.0.9",
+  "n_sequences": 76,
+  "n_samples": 126,
+  "n_residues": 13847,
+  "all": {
+    "n": 13847,
+    "pearson_r": 0.2863579874110968,
+    "MAE": 0.09933454932245628,
+    "RMSE": 0.14133404480108813,
+    "r_centered": 0.29205272125241016,
+    "per_sample_r_mean": 0.25768002468091455,
+    "per_sample_r_median": 0.19192290926982747
+  },
+  "offset_ceiling": {
+    "n": 13847,
+    "pearson_r": 0.4852982636133207,
+    "MAE": 0.08299462165256631,
+    "RMSE": 0.12514192770165003,
+    "r_centered": 0.29205272125241016,
+    "per_sample_r_mean": 0.25768002468091455,
+    "per_sample_r_median": 0.1919229092698275
+  },
+  "grouped_test26": {
+    "n": 2736,
+    "pearson_r": 0.21600590349107363,
+    "MAE": 0.11324102859392927,
+    "RMSE": 0.14560840265594321,
+    "r_centered": 0.3266026837306587,
+    "per_sample_r_mean": 0.23684007081520592,
+    "per_sample_r_median": 0.1730404360849822
+  },
+  "compact_model_90cv_seedavg": {
+    "n": 13847,
+    "pearson_r": 0.5142200838710764,
+    "MAE": 0.0836000003982229,
+    "RMSE": 0.12246763095684281,
+    "r_centered": 0.577794167468663,
+    "per_sample_r_mean": 0.49388828810575564,
+    "per_sample_r_median": 0.4927397198733303
+  },
+  "compact_model_grouped_test26": {
+    "n": 2736,
+    "pearson_r": 0.5485015599918098,
+    "MAE": 0.09048087340480056,
+    "RMSE": 0.11898493453735036,
+    "r_centered": 0.6513410323072124,
+    "per_sample_r_mean": 0.5374722845244426,
+    "per_sample_r_median": 0.5920129888383934
+  },
+  "paired_note": "DynaMine and compact model evaluated on the same residue positions."
+}

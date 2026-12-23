@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying manuscript and this repository."
+title: "A leakage-aware benchmark and evaluation protocol for sequence-based prediction of protein NMR observables"
+type: software
+version: 1.0.0
+date-released: 2026-12-23
+license: MIT
+repository-code: "https://github.com/<your-org>/BMRB-NMR-benchmark"
+authors:
+  - family-names: Xiao
+    given-names: Xiongjie
+  - family-names: Jiang
+    given-names: Bin
+  - family-names: Zhang
+    given-names: Xu
+  - family-names: Liu
+    given-names: Maili
+keywords:
+  - protein language model
+  - ESM2
+  - NMR
+  - J-coupling
+  - 15N relaxation
+  - order parameter
+  - residual dipolar coupling
+  - leakage-aware cross-validation
+  - Karplus equation

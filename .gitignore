@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.npy
+.DS_Store
+.venv/
+.env
+.ipynb_checkpoints/
+results/submission_figures/
+results/*/fold*/model.pt

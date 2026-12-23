@@ -1,0 +1,17 @@
+# Core analysis stack (Python 3.11)
+numpy>=1.26,<3
+pandas>=2.2,<3
+scipy>=1.11,<2
+scikit-learn>=1.4,<2
+matplotlib>=3.8,<4
+biopython==1.86
+requests>=2.31,<3
+python-docx>=1.1,<2
+
+# Model training / inference
+torch>=2.10,<3
+transformers==4.57.6
+peft>=0.10,<1
+
+# Optional external S2 baseline (DynaMine); uncomment if needed
+# b2bTools==3.0.9

@@ -1,0 +1,45 @@
+{
+  "data_dir": "data/model_cv_cov50",
+  "folds": [
+    {
+      "fold": 0,
+      "n_test_samples": 149,
+      "n_ref_sequences": 298,
+      "max_test_trainval_identity": 0.4875,
+      "worst_test_entry": "25390",
+      "n_test_entries_also_in_ref": 0
+    },
+    {
+      "fold": 1,
+      "n_test_samples": 168,
+      "n_ref_sequences": 299,
+      "max_test_trainval_identity": 0.4918,
+      "worst_test_entry": "15536",
+      "n_test_entries_also_in_ref": 0
+    },
+    {
+      "fold": 2,
+      "n_test_samples": 159,
+      "n_ref_sequences": 298,
+      "max_test_trainval_identity": 0.4918,
+      "worst_test_entry": "15521",
+      "n_test_entries_also_in_ref": 0
+    },
+    {
+      "fold": 3,
+      "n_test_samples": 204,
+      "n_ref_sequences": 298,
+      "max_test_trainval_identity": 0.4928,
+      "worst_test_entry": "4390",
+      "n_test_entries_also_in_ref": 0
+    },
+    {
+      "fold": 4,
+      "n_test_samples": 126,
+      "n_ref_sequences": 299,
+      "max_test_trainval_identity": 0.4928,
+      "worst_test_entry": "19335",
+      "n_test_entries_also_in_ref": 0
+    }
+  ]
+}
