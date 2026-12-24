@@ -14,7 +14,6 @@ The repository contains the data-curation, training, baseline, cross-validation,
 
 ```text
 src/rdc_relax/                 Python analysis, training, audit and figure scripts
-src/rdc_relax/legacy/          Pre-AFG figure scripts retained for provenance
 results/coverage_results/      Frozen CV summaries, split audits, grid-search output,
                                DynaMine baseline metrics and leakage sensitivity
 data/splits/                   Cluster reports and fold metadata for coverage-aware splits
@@ -24,7 +23,7 @@ environment.yml                Conda environment specification
 CITATION.cff                   Citation metadata
 ```
 
-Full processed datasets, per-fold samples, feature caches, trained checkpoints and the manuscript are archived in the companion submission/data release (see **Data availability**).
+Full processed datasets, per-fold metrics/samples, feature caches, trained checkpoints and the manuscript are archived in the companion submission/data release (see **Data availability**).
 
 ## Installation
 
@@ -127,7 +126,7 @@ python src/rdc_relax/make_final_figures_afg.py --base .
 python src/rdc_relax/make_scheme1_pymol.py
 ```
 
-Outputs are written to `results/submission_figures_afg/`. `make_scheme1_pymol.py` uses the PyMOL crops under `data/pymol/`; the pre-AFG figure scripts are kept under `src/rdc_relax/legacy/` for provenance.
+Outputs are written to `results/submission_figures_afg/`. `make_scheme1_pymol.py` uses the PyMOL crops under `data/pymol/`; pre-AFG figure scripts are not included in this compact release.
 
 ## Physically constrained Karplus comparator and grid search
 
@@ -162,7 +161,7 @@ python src/rdc_relax/audit_leakage_sensitivity.py --thresh 0.70
 | DynaMine S² baseline (13,847 residues) | r = 0.286, MAE = 0.0993 |
 | Compact model S² on same residues | r = 0.514, MAE = 0.0836 |
 
-Exact values and per-fold metrics are under `results/coverage_results/`.
+Exact summary values and split audits are under `results/coverage_results/`; per-fold metrics are available in the companion archive.
 
 ## Data availability
 
