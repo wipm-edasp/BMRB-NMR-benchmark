@@ -5,7 +5,7 @@ type: software
 version: 1.0.0
 date-released: 2026-12-23
 license: MIT
-repository-code: "https://github.com/<your-org>/BMRB-NMR-benchmark"
+repository-code: "https://github.com/wipm-edasp/BMRB-NMR-benchmark"
 authors:
   - family-names: Xiao
     given-names: Xiongjie
