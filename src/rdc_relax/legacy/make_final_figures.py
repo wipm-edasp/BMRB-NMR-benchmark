@@ -792,7 +792,7 @@ def scheme1_overview(base, outdir):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--base", default=os.environ.get("BMRB_BASE", os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))))
+    ap.add_argument("--base", default=os.environ.get("BMRB_BASE", os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))))
     args = ap.parse_args()
     outdir = os.path.join(args.base, "results", "submission_figures")
     os.makedirs(outdir, exist_ok=True)

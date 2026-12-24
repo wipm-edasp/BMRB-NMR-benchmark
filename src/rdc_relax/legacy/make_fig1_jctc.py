@@ -36,7 +36,7 @@ def label_bars(ax, bars, fmt="{:.2f}", dy=0.012, fs=5.8):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--base", default=os.environ.get("BMRB_BASE", os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))))
+    ap.add_argument("--base", default=os.environ.get("BMRB_BASE", os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))))
     ap.add_argument("--outdir", default="results/submission_figures_jctc")
     args = ap.parse_args()
     base = args.base

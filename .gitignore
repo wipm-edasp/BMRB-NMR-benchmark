@@ -11,5 +11,5 @@ __pycache__/
 .venv/
 .env
 .ipynb_checkpoints/
-results/submission_figures/
+results/submission_figures*/
 results/*/fold*/model.pt

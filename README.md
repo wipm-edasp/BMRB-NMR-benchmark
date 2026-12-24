@@ -14,9 +14,11 @@ The repository contains the data-curation, training, baseline, cross-validation,
 
 ```text
 src/rdc_relax/                 Python analysis, training, audit and figure scripts
+src/rdc_relax/legacy/          Pre-AFG figure scripts retained for provenance
 results/coverage_results/      Frozen CV summaries, split audits, grid-search output,
                                DynaMine baseline metrics and leakage sensitivity
 data/splits/                   Cluster reports and fold metadata for coverage-aware splits
+data/pymol/                    PyMOL inputs/crops for the Scheme 1 overview figure
 requirements.txt               Pinned Python dependencies
 environment.yml                Conda environment specification
 CITATION.cff                   Citation metadata
@@ -114,6 +116,18 @@ python src/rdc_relax/aggregate_relax_cv_seedavg.py \
   --prefix relax_cv_cov70 --data-dir data/model_cv_cov70 \
   --protocol "entry-level coverage-aware >=70% identity, 5-fold CV; 3 seeds"
 ```
+
+## Regenerating manuscript figures
+
+Final submission figures use the AFG restyling (`openscience_afg.mplstyle`). With the companion data release placed under the repository root:
+
+```bash
+python src/rdc_relax/make_fig1_jctc_afg.py --base .
+python src/rdc_relax/make_final_figures_afg.py --base .
+python src/rdc_relax/make_scheme1_pymol.py
+```
+
+Outputs are written to `results/submission_figures_afg/`. `make_scheme1_pymol.py` uses the PyMOL crops under `data/pymol/`; the pre-AFG figure scripts are kept under `src/rdc_relax/legacy/` for provenance.
 
 ## Physically constrained Karplus comparator and grid search
 

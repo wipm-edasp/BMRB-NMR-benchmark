@@ -1,0 +1,56 @@
+# AgentFigureGallery-inspired publication style (2026-12-24).
+# Visual references selected in gallery_bar_chart_1798085733:
+#   B10 / B20 (AF2chi) - saturated bars with dark outlines, restrained error bars
+#   B14 (mini-atlas) - clean axes, compact multi-panel composition, light grid
+# Palette: Okabe-Ito-inspired, colour-blind safe, with dark ink.
+
+axes.prop_cycle: cycler('color', ['0072b2', '1b9e77', 'e69f00', '117733', '6a51a3', 'd55e00', 'cc79a7', '56b4e9'])
+
+figure.facecolor: white
+figure.dpi: 140
+savefig.dpi: 600
+savefig.bbox: tight
+figure.figsize: 6.0, 4.0
+axes.facecolor: white
+
+text.color: 1a1a1a
+axes.labelcolor: 1a1a1a
+axes.edgecolor: 333333
+axes.linewidth: 0.8
+axes.grid: True
+axes.grid.axis: y
+grid.color: e8e8e8
+grid.linewidth: 0.55
+grid.alpha: 0.75
+grid.linestyle: -
+axes.spines.top: False
+axes.spines.right: False
+
+xtick.color: 333333
+ytick.color: 333333
+xtick.labelcolor: 1a1a1a
+ytick.labelcolor: 1a1a1a
+xtick.direction: out
+ytick.direction: out
+xtick.major.width: 0.7
+ytick.major.width: 0.7
+xtick.major.size: 3.0
+ytick.major.size: 3.0
+
+lines.linewidth: 1.7
+lines.solid_capstyle: round
+lines.solid_joinstyle: round
+lines.markersize: 5.5
+patch.linewidth: 0.6
+patch.edgecolor: 1a1a1a
+
+font.family: sans-serif
+font.sans-serif: Arial, Helvetica Neue, DejaVu Sans, sans-serif
+font.size: 9
+axes.titlesize: 10
+axes.titleweight: 600
+axes.titlelocation: left
+axes.labelsize: 8.8
+legend.fontsize: 7.2
+legend.frameon: False
+figure.titlesize: 11
