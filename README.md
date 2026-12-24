@@ -174,6 +174,10 @@ The repository includes split definitions and frozen summary metrics. Full proce
 
 Coverage-aware CV used five folds × three seeds (42/43/123). Training used one NVIDIA RTX PRO 6000 Blackwell GPU per run; peak CPU contention was mitigated by setting `OMP_NUM_THREADS=8` and `MKL_NUM_THREADS=8` per process. Post-hoc aggregation, split audits and baseline evaluations are CPU-only and take minutes.
 
+## Contact
+
+If you have any questions, comments, or suggestions, please contact us at [xiaoxj007@outlook.com](mailto:xiaoxj007@outlook.com).
+
 ## Citation
 
 If you use this code, please cite the manuscript (see `CITATION.cff`). Author emails, ORCID iDs and the final CRediT statement are maintained in the journal submission and will be added to the repository release metadata.
