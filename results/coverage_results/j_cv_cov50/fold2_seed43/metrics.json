@@ -1,11 +1,11 @@
 {
   "args": {
-    "base": "/home/xiao/workspace/bmrb_J_coupling/rdc_relaxation",
+    "base": ".",
     "data_dir": "data/model_j_cv_cov50/fold2",
     "samples_file": "j_samples.jsonl",
     "norm_file": "norm_stats.json",
-    "cache_file": "/home/xiao/workspace/bmrb_J_coupling/rdc_relaxation/data/model_j/features_cache_j.pt",
-    "out": "/home/xiao/workspace/bmrb_J_coupling/rdc_relaxation/results/j_cv_cov50/fold2_seed43",
+    "cache_file": "./data/model_j/features_cache_j.pt",
+    "out": "./results/j_cv_cov50/fold2_seed43",
     "tasks": "J",
     "epochs": 60,
     "batch_size": 16,
